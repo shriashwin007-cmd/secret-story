@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience signature mixology, chic tropical vibes, and luxury dining under a glass roof. Book tables and private events at Secret Story restobar in KNK Road, Chennai.">
+    <title>Secret Story Chennai | Premium Resto-Bar &amp; Lounge, Nungambakkam</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Top Policy Bar -->
+    <div class="top-bar">
+        <p>✨ Valet Parking Available | Strict Smart-Casual Dress Code | Open Daily: 12:00 PM - 12:00 AM</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-main">SECRET STORY</span>
+                <span class="logo-sub">RESTO-BAR &amp; COCKTAIL LOUNGE</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#experience" class="nav-link">The Experience</a></li>
+                    <li><a href="#mixology" class="nav-link">Mixology</a></li>
+                    <li><a href="#events" class="nav-link">Private Parties</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-accent btn-sm open-modal-btn" id="nav-cta-book">Reserve A Table</button>
+                <button class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-video-container">
+            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1600&q=80" alt="Secret Story Luxury Bar Ambiance" class="hero-bg-img" width="1600" height="900" fetchpriority="high">
+            <div class="hero-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="container hero-content-wrapper">
+            <div class="hero-content">
+                <div class="ambiance-tag">
+                    <span class="tag-dot"></span> The Slate Hotel, KNK Road
+                </div>
+                <h1>Signature Mixology.<br>Chic Tropical Vibes.</h1>
+                <p class="subtitle">Step into KNK Road's best-kept secret. Dine under a stunning two-level transparent glass ceiling surrounded by lush tropical interiors. Enjoy curated mixology and global fusion dining in Chennai's premier entertainment district.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-accent btn-lg btn-glow open-modal-btn">Reserve an Elite Table</button>
+                    <a href="#events" class="btn btn-outline-white btn-lg">Book Private Gatherings</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dual Experience Toggle (Brunch vs Nightlife) -->
+    <section class="experience-section" id="experience">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Atmosphere</span>
+                <h2>One Venue, Two Moods</h2>
+                <p class="section-desc">Witness our seamless transition from a bright, naturally-lit glass-roof lunch spot by day to an electric, high-energy cocktail lounge by night.</p>
+            </div>
+
+            <!-- Toggle Selector -->
+            <div class="toggle-container">
+                <button class="toggle-btn active" id="toggle-brunch">The Glass-Ceiling Brunch</button>
+                <button class="toggle-btn" id="toggle-nightlife">The Nightlife Energy</button>
+            </div>
+
+            <!-- Content Area (Swapped dynamically by Javascript) -->
+            <div class="experience-showcase" id="showcase-box">
+                <div class="grid-2 showcase-content-wrapper">
+                    <div class="showcase-text">
+                        <span class="experience-label" id="exp-label">12:00 PM - 6:00 PM</span>
+                        <h3 id="exp-title">Sunny Glass-Roof Dining</h3>
+                        <p id="exp-desc">Bask in natural sunlight filtering through our towering glass architecture. Our afternoon experience features a calm botanical landscape, popular weekend fusion brunches, signature mocktails, and a curated Continental and Pan-Asian menu designed for social lunches.</p>
+                        <div class="highlight-specs">
+                            <span class="spec-item">☀️ Naturally Lit</span>
+                            <span class="spec-item">🥗 Gourmet Platters</span>
+                            <span class="spec-item">🍹 Refreshing Infusions</span>
+                        </div>
+                    </div>
+                    <div class="showcase-visual">
+                        <div class="img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Botanical restaurant interior" class="showcase-img" id="exp-img">
+                            <div class="accent-frame"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mixology section ("Stories in a Glass") -->
+    <section class="mixology-section" id="mixology">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Signature Drinks</span>
+                <h2>Stories in a Glass</h2>
+                <p class="section-desc">Our mixologists craft more than just cocktails—they narrate stories. Experience signature flavors, premium botanical extracts, and dramatic tableside serves.</p>
+            </div>
+
+            <div class="cocktail-slider">
+                <!-- Cocktail 1 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-img-box">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80" alt="Secret Story Cocktail" class="cocktail-img">
+                    </div>
+                    <div class="cocktail-details">
+                        <h4>Narrative Crimson</h4>
+                        <p class="ingredients">Dark rum, wild berries, smoking rosemary, citrus oil, bitters.</p>
+                        <p class="card-desc">A deep, complex signature served with a dramatic mist of smoking rosemary to lock in woodsy undertones.</p>
+                    </div>
+                </div>
+
+                <!-- Cocktail 2 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-img-box">
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Mixology Craft Drink" class="cocktail-img">
+                    </div>
+                    <div class="cocktail-details">
+                        <h4>The Tropical Secret</h4>
+                        <p class="ingredients">Premium gin, elderflower extract, fresh cucumber ribbon, tonic, lime zest.</p>
+                        <p class="card-desc">Light, crisp, and refreshing—specially concocted to match our lush glass-ceiling afternoon vibes.</p>
+                    </div>
+                </div>
+
+                <!-- Cocktail 3 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-img-box">
+                        <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=600&q=80" alt="Upscale Signature Drink" class="cocktail-img">
+                    </div>
+                    <div class="cocktail-details">
+                        <h4>Botanical Smoke</h4>
+                        <p class="ingredients">Whiskey, smoked honey syrup, orange bitters, dramatic cinnamon torch.</p>
+                        <p class="card-desc">A heavy, warm blend crafted for the night. Torched tableside on a block of pure oak wood.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banquet Hall / Party Bookings Multi-Lead Form -->
+    <section class="events-section" id="events">
+        <div class="container grid-2 events-layout">
+            <div class="events-content">
+                <span class="section-tag">Banquets &amp; Lounge Gatherings</span>
+                <h2>Corporate Events &amp; VIP Parties</h2>
+                <p>Secret Story handles premium lounge experiences and corporate open-bar banquets for groups of **50 to 250+ guests**. Elevate your next milestone, bachelor party, or corporate cocktail dinner in Anna Nagar/Nungambakkam's most sought-after Resto-Bar venue.</p>
+                
+                <div class="events-perks">
+                    <div class="perk-item">
+                        <span class="perk-num">250</span>
+                        <span class="perk-label">Max Guest Capacity</span>
+                    </div>
+                    <div class="perk-item">
+                        <span class="perk-num">VIP</span>
+                        <span class="perk-label">Upper Deck Seating</span>
+                    </div>
+                    <div class="perk-item">
+                        <span class="perk-num">Bar</span>
+                        <span class="perk-label">Custom Open Bar Quotes</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="events-form-box">
+                <h4>Request Open-Bar Quote</h4>
+                <p class="form-sub">Submit details below and our banquet coordinator will reach out directly on WhatsApp with pricing packages.</p>
+                
+                <form class="lead-form" id="partyForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="eventHost">Contact Name</label>
+                            <input type="text" id="eventHost" placeholder="e.g. HR Manager / Host" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventPhone">WhatsApp Number</label>
+                            <input type="tel" id="eventPhone" placeholder="e.g. 98765 43210" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="eventType">Event Style</label>
+                            <select id="eventType">
+                                <option value="Corporate Cocktail Party">Corporate Cocktail Dinner</option>
+                                <option value="Private VIP Lounge Booking">Private VIP Gathering (Upper Deck)</option>
+                                <option value="Bachelor / Birthday Bash">Birthday / Bachelor Party</option>
+                                <option value="Weekend Elite Brunch Group">Weekend Brunch (50+ guests)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guestCount">Estimated Guests</label>
+                            <select id="guestCount">
+                                <option value="30 - 50 Guests">30 - 50 Guests</option>
+                                <option value="50 - 100 Guests">50 - 100 Guests</option>
+                                <option value="100 - 200 Guests">100 - 200 Guests</option>
+                                <option value="200+ Guests">200+ Guests</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="partyDate">Proposed Event Date</label>
+                        <input type="date" id="partyDate" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-accent btn-block">Get Custom Quote via WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strict Policy / FAQ Communication -->
+    <section class="policies-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">House Rules</span>
+                <h2>Entry Policies &amp; Reservations</h2>
+                <p class="section-desc">To avoid any entry friction, please read our reservation terms carefully. We enforce a smart code to maintain our upscale social experience.</p>
+            </div>
+
+            <div class="grid-3 policies-grid">
+                <div class="policy-card">
+                    <div class="policy-num">01</div>
+                    <h3>Dress Code Policy</h3>
+                    <p>Smart casuals only. Collared shirts and closed shoes are mandatory for gentlemen. Sleeveless tees, sportswear, sandals, and open footwear are strictly prohibited.</p>
+                </div>
+
+                <div class="policy-card highlighted">
+                    <div class="policy-num">02</div>
+                    <h3>Stag / Couple Entry Rules</h3>
+                    <p>To ensure a balanced social atmosphere, all-male ("stag") bookings on weekends require prior approval. Double-check with our host before checking in via Zomato/Dineout.</p>
+                </div>
+
+                <div class="policy-card">
+                    <div class="policy-num">03</div>
+                    <h3>Age Restrictions</h3>
+                    <p>Age limit is 21+. A valid physical government ID proof is mandatory for every guest. Digital soft copies or college IDs are not accepted at the door.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Block -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="grid-2 contact-layout">
+                <div class="contact-info-block">
+                    <span class="section-tag">Reservations &amp; Location</span>
+                    <h2>Dine With Us</h2>
+                    <p class="section-desc">Secret Story is located on Khader Nawaz Khan Road, Nungambakkam, Chennai, inside The Slate Hotel premises.</p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="cd-text">
+                                <h5>Address</h5>
+                                <p>The Slate Hotel, 23/13, Khader Nawaz Khan Road, Nungambakkam, Chennai, Tamil Nadu 600006</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </div>
+                            <div class="cd-text">
+                                <h5>Operating Hours</h5>
+                                <p>Monday – Sunday: 12:00 PM – 12:00 AM <br><strong>Valet parking available</strong></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="cd-text">
+                                <h5>Reservation Hotlines</h5>
+                                <p><a href="tel:+918428015000" style="color: var(--accent); text-decoration: none; font-weight: 700;">+91 84280 15000</a> | <a href="tel:+918428075000" style="color: var(--accent); text-decoration: none; font-weight: 700;">+91 84280 75000</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map-block">
+                    <div class="map-container">
+                        <!-- We will embed a styled map card that links to Google Maps direction -->
+                        <div class="map-overlay-card">
+                            <div class="map-card-header">
+                                <span class="badge">Google Maps</span>
+                                <h4>Secret Story Chennai</h4>
+                            </div>
+                            <p>Premium Resto-Bar inside The Slate Hotel premises, Khader Nawaz Khan Road.</p>
+                            <a href="https://maps.google.com/?q=Secret+Story+The+Slate+Hotel+Chennai" target="_blank" class="btn btn-accent btn-sm">Get Directions &rarr;</a>
+                        </div>
+                        <!-- Real Interactive Google Map Embed -->
+                        <iframe
+                            width="100%"
+                            height="100%"
+                            style="border:0;"
+                            loading="lazy"
+                            allowfullscreen
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps/embed/v1/place?key=AIzaSyAsEy9eCUFFL21DkJVxo5tQO2FWcIPiTX8&q=Secret+Story,The+Slate,KNK+Road,Nungambakkam,Chennai">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Reservation Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalCloseBtn">&times;</button>
+            <div class="modal-header">
+                <h3>Reserve an Elite Table</h3>
+                <p>Submit request below. Our hostess will contact you via WhatsApp/Call to confirm availability.</p>
+            </div>
+            <form class="modal-form" id="bookingForm">
+                <div class="form-group">
+                    <label for="clientName">Your Name</label>
+                    <input type="text" id="clientName" placeholder="e.g. Rahul Sharma" required>
+                </div>
+                <div class="form-group">
+                    <label for="clientPhone">WhatsApp Number</label>
+                    <input type="tel" id="clientPhone" placeholder="e.g. 98765 43210" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="partyGuests">Total Guests</label>
+                        <select id="partyGuests">
+                            <option value="2 Guests">2 Guests</option>
+                            <option value="3-4 Guests">3-4 Guests</option>
+                            <option value="5-8 Guests">5-8 Guests</option>
+                            <option value="8+ Guests">8+ Guests (Group Booking)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="partyZone">Preferred Zone</label>
+                        <select id="partyZone">
+                            <option value="Glass Roof Dining (Ground Floor)">Glass-Ceiling Dining Room</option>
+                            <option value="Lounge Bar (Upper Deck)">Lounge Bar Upper Deck</option>
+                            <option value="VIP Area (Next to DJ)">VIP Lounge Area</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="partyDate">Preferred Date</label>
+                        <input type="date" id="partyDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="partyTime">Preferred Time</label>
+                        <select id="partyTime">
+                            <option value="12:30 PM (Lunch)">12:30 PM (Lunch)</option>
+                            <option value="2:30 PM (Lunch)">2:30 PM (Lunch)</option>
+                            <option value="7:30 PM (Dinner)">7:30 PM (Dinner)</option>
+                            <option value="9:30 PM (Dinner & Nightlife)">9:30 PM (Night Lounge)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-accent btn-block">Send Booking Inquiry via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo logo-white">
+                    <span class="logo-main">SECRET STORY</span>
+                    <span class="logo-sub">RESTO-BAR &amp; COCKTAIL LOUNGE</span>
+                </a>
+                <p>KNK Road's ultimate culinary &amp; nightlife destination. Set inside The Slate Hotel, we provide luxury dining, signature mixology, and high-energy weekend gatherings.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Lounge Map</h5>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#experience">The Experience</a></li>
+                    <li><a href="#mixology">Signature Drinks</a></li>
+                    <li><a href="#events">Corporate Bookings</a></li>
+                    <li><a href="#contact">Find Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-payments">
+                <h5>House Settings</h5>
+                <div class="house-badges">
+                    <span class="badge-item">Age 21+</span>
+                    <span class="badge-item">Smart Casuals</span>
+                    <span class="badge-item">Valet Parking</span>
+                    <span class="badge-item">UPI &amp; Card</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Secret Story Chennai. All Rights Reserved. | Designed & Developed by <a href="https://codewithathis.github.io/profile/" target="_blank" rel="noopener noreferrer" class="developer-link">CodeWithAthis</a></p>
+        </div>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <div class="chatbot-button" id="chatbotBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></svg>
+    </div>
+
+    <div class="chatbot-window" id="chatbotWindow" style="display:none;">
+        <div class="chatbot-header">
+            <span>Secret Story Assistant</span>
+            <button id="closeChatBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="chatbot-message bot">Hello! I’m here to help you learn about Secret Story. Ask me anything about the venue, menu, or bookings.</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Type your question..." />
+            <button id="sendBtn" class="send-btn">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
